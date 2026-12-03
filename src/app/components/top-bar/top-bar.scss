@@ -1,0 +1,15 @@
+@use '../../../palette.scss' as palette;
+
+.top-bar{
+    color:  map-get(palette.$palette, contrast, color1);
+    background-color: map-get(palette.$palette, color2);
+
+    height:40px;
+    border-radius: 20px;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.9em;
+}
+
+.nav-section.active{
+    color: map-get(palette.$palette, color3)
+}

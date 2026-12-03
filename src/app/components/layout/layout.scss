@@ -1,0 +1,6 @@
+@use '@angular/material' as mat;
+@use '../../../palette.scss' as palette;
+
+.landing-page{
+    background-color: map-get(palette.$palette, color1);
+}
