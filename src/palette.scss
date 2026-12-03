@@ -1,0 +1,19 @@
+@use '@angular/material' as mat;
+
+$palette: (
+  color1: #000000,
+  color2: #252525,
+  color3: #6248A4,
+  color4: #9173D7,
+  color5: #F0E7D5,
+  color6: #FFFFFF,
+
+  contrast: (
+    color1: #FFFFFF,
+    color2: #FFFFFF,
+    color3: #FFFFFF,
+    color4: #000000,
+    color5: #252525,
+    color6: #000000,
+  )
+);
