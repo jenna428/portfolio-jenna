@@ -1,0 +1,11 @@
+<div class="skills col-10 text-center">
+    <h1 class="my-3">Skills</h1>
+    <div class="skill d-flex justify-content-around align-items-around flex-wrap row-gap-4">
+        @for (skill of skills; track skill){
+            <div class="skill-card d-flex flex-column justify-content-center align-items-center ">
+                <svg class="icon" fill="#FFFFFF" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>{{ skill.title }}</title><path [attr.d]="skill.icon"/></svg>
+                <h2 class="mt-2 mb-0">{{ skill.name }}</h2>
+            </div>
+        }
+    </div>
+</div>

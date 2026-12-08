@@ -1,0 +1,41 @@
+@use '../../../palette.scss' as palette;
+
+h1{
+    font-family: "JetBrains Mono", monospace;
+    color: map-get(palette.$palette, color6);
+    font-size: 1.5em;
+}
+
+h2{
+    font-family: "JetBrains Mono", monospace;
+    color: map-get(palette.$palette, color6);
+    font-size: 0.8em;
+}
+
+.icon{
+    width: 50px;
+    height: 50px;
+}
+
+.skill-cards{
+    margin-top: 50px;
+}
+
+.skill-card {
+    width: 100px;
+    height: 100px;
+    box-sizing: border-box;
+
+    border: 1px solid map-get(palette.$palette, color3);
+    border-radius: 10px;
+
+    background-color: rgba(map-get(palette.$palette, color3), 0.2);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+
+    transition: transform 0.2s;
+
+    &:hover {
+        transform: scale(1.1);
+    }
+}

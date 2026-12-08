@@ -6,9 +6,10 @@ import { App } from './app';
 import { Layout } from './components/layout/layout';
 import { TopBar } from './components/top-bar/top-bar';
 import { About } from './components/about/about';
+import { Skills } from './components/skills/skills';
 
 @NgModule({
-  declarations: [App, Layout, TopBar, About],
+  declarations: [App, Layout, TopBar, About, Skills],
   imports: [BrowserModule, AppRoutingModule],
   providers: [provideBrowserGlobalErrorListeners()],
   bootstrap: [App],
