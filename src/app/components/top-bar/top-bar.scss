@@ -11,5 +11,6 @@
 }
 
 .nav-section.active{
-    color: map-get(palette.$palette, color3)
+    color: map-get(palette.$palette, color3);
+    text-shadow: 1px 1px 10px;
 }

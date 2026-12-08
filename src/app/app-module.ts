@@ -5,9 +5,10 @@ import { AppRoutingModule } from './app-routing-module';
 import { App } from './app';
 import { Layout } from './components/layout/layout';
 import { TopBar } from './components/top-bar/top-bar';
+import { About } from './components/about/about';
 
 @NgModule({
-  declarations: [App, Layout, TopBar],
+  declarations: [App, Layout, TopBar, About],
   imports: [BrowserModule, AppRoutingModule],
   providers: [provideBrowserGlobalErrorListeners()],
   bootstrap: [App],

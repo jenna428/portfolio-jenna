@@ -1,0 +1,54 @@
+@use '../../../palette.scss' as palette;
+
+.about{
+    color: map-get(palette.$palette, contrast, color1);
+}
+
+h1{
+    font-family: "Press Start 2P", system-ui;
+    font-size: 2em;
+}
+
+h2{
+    font-family: "JetBrains Mono", monospace;
+    font-size: 1.5em;
+    color: transparent;
+}
+
+
+h3{
+    font-family: "JetBrains Mono", monospace;
+    font-size: 1em;
+    text-shadow: 1px 1px 5px;
+    white-space: pre-line;
+    height: 35px;
+}
+
+p{
+    font-family: "Inter", sans-serif;
+    font-size: 1em;
+    font-weight: 400;
+    color: map-get(palette.$palette, color9);
+}
+
+.cursor {
+  display: inline-block;
+  width: 1em;
+  height: 2px;
+  margin-left: 2px;
+  background: map-get(palette.$palette, color3);
+  vertical-align: text-bottom;
+  animation: blink 0.8s step-end infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+.gradient-text{
+    background-image: linear-gradient(90deg, map-get(palette.$palette, color3), map-get(palette.$palette, color8));
+    width: fit-content;
+
+    -webkit-background-clip: text;
+    background-clip: text;
+}

@@ -8,7 +8,7 @@ import { Component, signal } from '@angular/core';
 })
 export class TopBar {
   sections = [ 'About', 'Skills', 'Projects', 'Contact']
-  selected = signal('')
+  selected = signal('About')
 
   select(section: string){
     this.selected.set(section);
